@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "sessiondecrypt",
+        "uuid": 21656428,
+        "checksum": "ua5gu"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "production"
+    }
+}
